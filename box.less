@@ -1,0 +1,20 @@
+.box-style(@color,@size){
+    background: @color;
+    width: @size * 1px;
+    height: @size * 1px;
+    border: @border;
+    border-radius: @radius;
+    margin: 45px;
+}
+
+.red{.box-style(@red, 100);}
+.blue{.box-style(@blue, 200);}
+.green{.box-style(@green, 250);}
+.purple{.box-style(@purple, 50);}
+
+.container{
+    margin-top: 80px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
